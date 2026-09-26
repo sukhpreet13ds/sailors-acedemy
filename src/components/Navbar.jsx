@@ -709,8 +709,8 @@ const Navbar = () => {
 
             {/* Certificate */}
             <Link
-              to="/certificate"
-              className={`mobile-nav-item ${location.pathname === "/certificate" ? "active" : ""}`}
+              to="/e-certificate"
+              className={`mobile-nav-item ${location.pathname === "/e-certificate" ? "active" : ""}`}
               onClick={closeAllMenus}
             >
               <div className="mobile-item-left">

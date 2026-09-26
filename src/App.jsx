@@ -8,6 +8,7 @@ import Contact from "./pages/Contact";
 import Enroll from "./pages/Enroll";
 import Privacy from "./pages/Privacy";
 import Terms from "./pages/Terms";
+import Certificate from "./pages/Certificate";
 import Navbar from "./components/Navbar";
 import Tagline from "./components/Tagline";
 import Cta from "./components/Cta";
@@ -33,8 +34,10 @@ function AppContent() {
         <Route path="/enroll" exact element={<Enroll />} />
         <Route path="/privacy" exact element={<Privacy />} />
         <Route path="/terms" exact element={<Terms />} />
+        <Route path="/e-certificate" exact element={<Certificate />} />
+        <Route path="/e-certificate" exact element={<Certificate />} />
       </Routes>
-      {location.pathname !== "/course" && location.pathname !== "/scholarship" && location.pathname !== "/contact-us" && location.pathname !== "/contact" && location.pathname !== "/enroll" && location.pathname !== "/privacy" && location.pathname !== "/terms" && <Cta />}
+      {location.pathname !== "/course" && location.pathname !== "/scholarship" && location.pathname !== "/contact-us" && location.pathname !== "/contact" && location.pathname !== "/enroll" && location.pathname !== "/privacy" && location.pathname !== "/terms" && location.pathname !== "/e-certificate" && location.pathname !== "/e-certificate" && <Cta />}
       <Footer />
     </>
   );

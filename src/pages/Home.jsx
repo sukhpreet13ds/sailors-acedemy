@@ -345,7 +345,7 @@ const Home = () => {
                             Generate your certified e-Certificate of Successful Completion for industry placements directly online.
                         </span>
                     </div>
-                    <Link to="/certificate" className="notice-btn btn-effect">
+                    <Link to="/e-certificate" className="notice-btn btn-effect">
                         Validate Certificate
                     </Link>
                 </div>
@@ -437,49 +437,49 @@ const Home = () => {
 
             {/* 4. STATS METRICS COUNTER BAR */}
             <section className="stats-section">
-    <div className="stats-container">
+                <div className="stats-container">
 
-        {/* Card 1 */}
-        <div className="stat-pill-card scroll-reveal">
-            <div className="stat-circle-badge">
-                <span>83%</span>
-            </div>
-            <div className="stat-pill-text">
-                <h3>PLACEMENT SUCCESS RATE</h3>
-                <Link to="/enroll" className="stat-enroll-link">
-                    Enroll Now
-                </Link>
-            </div>
-        </div>
+                    {/* Card 1 */}
+                    <div className="stat-pill-card scroll-reveal">
+                        <div className="stat-circle-badge">
+                            <span>83%</span>
+                        </div>
+                        <div className="stat-pill-text">
+                            <h3>PLACEMENT SUCCESS RATE</h3>
+                            <Link to="/enroll" className="stat-enroll-link">
+                                Enroll Now
+                            </Link>
+                        </div>
+                    </div>
 
-        {/* Card 2 */}
-        <div className="stat-pill-card scroll-reveal">
-            <div className="stat-circle-badge">
-                <span>50+</span>
-            </div>
-            <div className="stat-pill-text">
-                <h3>INDUSTRY-READY MODULES</h3>
-                <Link to="/enroll" className="stat-enroll-link">
-                    Enroll Now
-                </Link>
-            </div>
-        </div>
+                    {/* Card 2 */}
+                    <div className="stat-pill-card scroll-reveal">
+                        <div className="stat-circle-badge">
+                            <span>50+</span>
+                        </div>
+                        <div className="stat-pill-text">
+                            <h3>INDUSTRY-READY MODULES</h3>
+                            <Link to="/enroll" className="stat-enroll-link">
+                                Enroll Now
+                            </Link>
+                        </div>
+                    </div>
 
-        {/* Card 3 */}
-        <div className="stat-pill-card scroll-reveal">
-            <div className="stat-circle-badge">
-                <span>#1</span>
-            </div>
-            <div className="stat-pill-text">
-                <h3>STUDENT-TRUSTED INSTITUTE</h3>
-                <Link to="/enroll" className="stat-enroll-link">
-                    Enroll Now
-                </Link>
-            </div>
-        </div>
+                    {/* Card 3 */}
+                    <div className="stat-pill-card scroll-reveal">
+                        <div className="stat-circle-badge">
+                            <span>#1</span>
+                        </div>
+                        <div className="stat-pill-text">
+                            <h3>STUDENT-TRUSTED INSTITUTE</h3>
+                            <Link to="/enroll" className="stat-enroll-link">
+                                Enroll Now
+                            </Link>
+                        </div>
+                    </div>
 
-    </div>
-</section>
+                </div>
+            </section>
 
             {/* 5. ACADEMIC TRACKS / COURSES GRID SECTION */}
             <section className="academic-tracks-section">
@@ -579,7 +579,7 @@ const Home = () => {
                             <div className="track-content">
                                 <h3 className="track-name">AI and Automation Professional Program</h3>
                                 <p className="track-desc">
-                                   Professional training in corporate AI strategies and workflow automation.
+                                    Professional training in corporate AI strategies and workflow automation.
                                 </p>
                                 <div className="catalog-card-meta-block">
                                     <div className="catalog-meta-top-row">
@@ -908,7 +908,7 @@ const Home = () => {
                 </div>
             </section>
 
-            
+
         </>
     );
 };
